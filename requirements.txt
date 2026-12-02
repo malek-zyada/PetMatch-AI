@@ -3,6 +3,9 @@ torchvision
 matplotlib
 numpy
 pytest
+<<<<<<< HEAD
 pillow
 gradio
 
+=======
+>>>>>>> origin/main
