@@ -1,4 +1,3 @@
-"""Day 2: download the Oxford-IIIT Pet Dataset and explore it."""
 from collections import Counter
 from pathlib import Path
 
